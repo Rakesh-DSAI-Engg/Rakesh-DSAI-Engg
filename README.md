@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi There 👋
 
 I'm an Engineer exploring the world of Data Science, AI, and Machine Learning.
 
