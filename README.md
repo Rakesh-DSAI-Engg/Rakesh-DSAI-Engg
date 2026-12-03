@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm an Engineer exploring the world of Data Science, AI, and Machine Learning.
+
+With a background in Electrical Engineering, Industrial Automation, and Software Testing, I'm passionate about applying AI to solve real-world industrial problems.
+
+Learning, building, and growing in the field of Industrial AI.
+
 <!--
 **Rakesh-DSAI-Engg/Rakesh-DSAI-Engg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
